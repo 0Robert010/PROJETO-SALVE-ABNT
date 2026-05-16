@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+
+entrada/*.docx
+saida/*.docx
+backup/*.docx
+
+!entrada/.gitkeep
+!saida/.gitkeep
+!backup/.gitkeep

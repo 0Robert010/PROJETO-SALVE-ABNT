@@ -1,0 +1,10 @@
+{
+    "fonte": "Times New Roman",
+    "fonte_tamanho_corpo": 12,
+    "fonte_tamanho_especial": 10,
+    "pagina_inicial_numeracao_visivel": 2,
+    "alinhamento_titulos": "esquerda",
+    "aplicar_citacoes_longas_automaticamente": true,
+    "marcador_citacao": "[CITACAO]",
+    "saida_sufixo": "_ABNT"
+}
